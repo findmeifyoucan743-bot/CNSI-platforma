@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#071322">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>CNSI — Securitate și Informații</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ═══════════════════════════════════════════════════════
+       FIREBASE SDK (compat mode — funcționează fără bundler)
+       ═══════════════════════════════════════════════════════ -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <!-- QR generator — pentru cartela digitală -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+
+  <!-- EmailJS — pentru email automat -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- jsQR — decodare QR din cameră (WebRTC nativ) -->
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- Firebase se inițializează async; conținut injectat de JS -->
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       APLICAȚIE — ordinea contează!
+       ═══════════════════════════════════════════════════════ -->
+  <script src="js/logo_data.js"></script>
+  <script src="js/firebase_config.js"></script>  <!-- ← completați cu datele voastre -->
+  <script src="js/config.js"></script>
+  <script src="js/db.js"></script>               <!-- ← Firebase layer -->
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/qr_scanner.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/profile.js"></script>
+  <script src="js/pages/news.js"></script>
+  <script src="js/pages/exams.js"></script>
+  <script src="js/pages/admin.js"></script>
+  <script src="js/pages/notifications.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
